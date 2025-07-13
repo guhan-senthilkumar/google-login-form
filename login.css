@@ -1,0 +1,45 @@
+.register-container, .login-container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.register-container h2, .login-container h2 {
+    margin-bottom: 20px;
+    color: #202124;
+}
+
+.register-container input, .login-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.register-container button, .login-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #1a73e8;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.register-container button:hover, .login-container button:hover {
+    background-color: #1558b0;
+}
+
+.register-container p, .login-container p {
+    color: #1a73e8;
+    cursor: pointer;
+    margin-top: 15px;
+}

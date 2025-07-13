@@ -1,0 +1,34 @@
+body{
+    background-color: aqua;
+     width: 100vw;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.nav-bar{
+    width: 270px;
+    height: 220px;
+    background-color: antiquewhite;
+    font-size: x-large;
+    color:crimson;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.nav-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    text-decoration: none;
+}
+.nav-bar input{
+    margin-left: 25px;
+    margin-top: 20px;
+    font-size:large;
+}
+h3{
+    text-align: center;
+}
